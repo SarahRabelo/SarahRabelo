@@ -4,7 +4,7 @@
 **`💻 Desenvolvedora Backend em formação`**
 
 
-Me chamo Sarah Rabelo, tenho 21 anos e sou natural de São Paulo. Atualmente, curso Ciência da Computação e estou em formação como desenvolvedora backend, com foco em Java e Python. Estou desenvolvendo meus primeiros projetos para aprimorar minhas habilidades e conquistar minha primeira oportunidade na área de tecnologia.
+Me chamo Sarah Rabelo, tenho 21 anos e atualmente, curso Ciência da Computação e estou em formação como desenvolvedora backend, com foco em Java e Python. Estou desenvolvendo meus primeiros projetos para aprimorar minhas habilidades e conquistar minha primeira oportunidade na área de tecnologia.
 
 ### 🤖 Tecnologias
 Principais tecnologias que utilizo e estou aprendendo:
